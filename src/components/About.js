@@ -7,13 +7,20 @@ function About() {
     <section className="about section">
       <article className="about__info">
         <h1>
-          <small>¡Hey!</small>
-          soy Yoneiker González
+          <small>¡Hey! soy</small>
+          Yoneiker González
         </h1>
+        <h2 className="about__role">
+          Desarrollador Full Stack · Especialista en Frontend (React + TypeScript)
+        </h2>
         <p>
-          Hola, ¿Que tal? soy desarrollador web frontend, me dedico a maquetar y
-          construir sitios web desde cero. Actualmente estoy manejando la
-          libreria ReactJs, junto con herramientas como CSS3, HTML5 y màs.
+          Desarrollador web con más de 6 años de experiencia construyendo
+          sistemas internos para el sector financiero: dashboards de métricas,
+          paneles administrativos y flujos de aprobación. Especialista en React
+          y TypeScript, con experiencia full stack en Nest.js y bases de datos
+          relacionales. Actualmente lidero un equipo frontend de 2
+          desarrolladores. Me enfoco en convertir datos de negocio en
+          interfaces claras que los equipos usan a diario para decidir.
         </p>
         <ul className="icons">
           <li className="icon-box">
