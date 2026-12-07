@@ -1,30 +1,43 @@
+import rickImg from './assets/projects/rick.webp';
+import rockPaperScissorsImg from './assets/projects/rock-paper-scissors.webp';
+import wordleImg from './assets/projects/wordle.webp';
+import cryptoverseImg from './assets/projects/cryptoverse.webp';
+import works1Img from './assets/projects/works1.webp';
+import works2Img from './assets/projects/works2.webp';
+import works10Img from './assets/projects/works10.webp';
+import works11Img from './assets/projects/works11.webp';
+import works9Img from './assets/projects/works9.webp';
+import works13Img from './assets/projects/works13.webp';
+import works12Img from './assets/projects/works12.webp';
+import works14Img from './assets/projects/works14.webp';
+
 export const data = [
   {
     title: 'Rick and Morty',
     url: 'https://rick-and-morty-529c1.web.app/',
     summary: '',
-    img: 'rick.webp',
+    img: rickImg,
     tech: ['ReactJs'],
   },
   {
     title: 'Rock Paper Scissors',
     url: 'https://rock-paper-and-scissors-a5e38.web.app/',
     summary: '',
-    img: 'rock-paper-scissors.webp',
+    img: rockPaperScissorsImg,
     tech: ['ReactJs'],
   },
   {
     title: 'Wordle',
     url: 'https://wordle-df8a4.web.app',
     summary: '',
-    img: 'wordle.webp',
+    img: wordleImg,
     tech: ['ReactJs'],
   },
   {
     title: 'Cryptoverse',
     url: 'https://cryptoverse-16bb2.web.app',
     summary: '',
-    img: 'cryptoverse.webp',
+    img: cryptoverseImg,
     tech: ['ReactJs'],
   },
   // {
@@ -60,7 +73,7 @@ export const data = [
     title: 'CorporateV2',
     url: 'https://yone27.github.io/MisTemplates/corporatev2/',
     summary: '',
-    img: 'works1.webp',
+    img: works1Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -68,7 +81,7 @@ export const data = [
     title: 'Studio Tattoo',
     url: 'https://yone27.github.io/MisTemplates/studioTattoo',
     summary: '',
-    img: 'works2.webp',
+    img: works2Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -76,7 +89,7 @@ export const data = [
     title: 'Creative Agency',
     url: 'https://yone27.github.io/MisTemplates/creativeAgency',
     summary: '',
-    img: 'works10.webp',
+    img: works10Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -84,7 +97,7 @@ export const data = [
     title: 'Fitness',
     url: 'https://yone27.github.io/MisTemplates/couching',
     summary: '',
-    img: 'works11.webp',
+    img: works11Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -92,7 +105,7 @@ export const data = [
     title: 'Relocation',
     url: 'https://yone27.github.io/MisTemplates/relocation',
     summary: '',
-    img: 'works9.webp',
+    img: works9Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -100,7 +113,7 @@ export const data = [
     title: 'LawFirm',
     url: 'https://yone27.github.io/MisTemplates/lawFirm',
     summary: '',
-    img: 'works13.webp',
+    img: works13Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -108,7 +121,7 @@ export const data = [
     title: 'Dentist',
     url: 'https://yone27.github.io/MisTemplates/dentist',
     summary: '',
-    img: 'works12.webp',
+    img: works12Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },
@@ -116,7 +129,7 @@ export const data = [
     title: 'Sim Mobile',
     url: 'https://yone27.github.io/MisTemplates/simMobile',
     summary: '',
-    img: 'works14.webp',
+    img: works14Img,
     tech: ['Templates'],
     classCustom: 'card-a',
   },

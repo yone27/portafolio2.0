@@ -8,7 +8,7 @@ function Card({ img, url, title, summary, tech, classCustom }) {
                 <a href={url} target="_blank" rel="noopener noreferrer">
                     <figure>
                         <img
-                            src={`/${img}`}
+                            src={img}
                             className="card__img"
                             alt={`Captura del proyecto ${title}`}
                             loading="lazy"
