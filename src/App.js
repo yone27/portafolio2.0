@@ -1,6 +1,5 @@
 import React from 'react';
 import './App.css';
-import './fontawesome/css/all.css';
 
 import About from './components/About';
 import Card from './components/Card';

@@ -7,7 +7,15 @@ function Card({ img, url, title, summary, tech, classCustom }) {
             <aside className="card__aside">
                 <a href={url} target="_blank" rel="noopener noreferrer">
                     <figure>
-                        <img src={`/${img}`} className="card__img" alt={title} />
+                        <img
+                            src={`/${img}`}
+                            className="card__img"
+                            alt={`Captura del proyecto ${title}`}
+                            loading="lazy"
+                            decoding="async"
+                            width="720"
+                            height="1200"
+                        />
                     </figure>
                 </a>
             </aside>

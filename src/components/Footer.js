@@ -1,4 +1,5 @@
 import React from 'react'
+import Icon from './Icon';
 import './Footer.css';
 
 function Footer() {
@@ -9,19 +10,19 @@ function Footer() {
             </header>
             <article className="icon-box">
                 <aside className="icon">
-                    <i className="fa fa-phone"></i>
+                    <Icon name="phone" />
                 </aside>
                 <header className="info">
-                    <h4>Celular</h4>
+                    <h3>Celular</h3>
                     <p>+58 424 182 7991</p>
                 </header>
             </article>
             <article className="icon-box">
                 <aside className="icon">
-                    <i className="fa fa-envelope"></i>
+                    <Icon name="envelope" />
                 </aside>
                 <header className="info">
-                    <h4>Email</h4>
+                    <h3>Email</h3>
                     <p>yonex27000@gmail.com</p>
                 </header>
             </article>

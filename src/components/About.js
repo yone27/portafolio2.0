@@ -1,4 +1,5 @@
 import React from 'react';
+import Icon from './Icon';
 
 import './About.css';
 
@@ -25,19 +26,19 @@ function About() {
         <ul className="icons">
           <li className="icon-box">
             <div className="icon">
-              <i className="fa fa-phone"></i>
+              <Icon name="phone" />
             </div>
             <div className="info">
-              <h4>Celular</h4>
+              <h3>Celular</h3>
               <p>+58 424 182 7991</p>
             </div>
           </li>
           <li className="icon-box">
             <div className="icon">
-              <i className="fa fa-envelope"></i>
+              <Icon name="envelope" />
             </div>
             <div className="info">
-              <h4>Email</h4>
+              <h3>Email</h3>
               <p>
                 <a href="mailto: yonex27000@gmail.com">yonex27000@gmail.com</a>
               </p>
@@ -45,19 +46,19 @@ function About() {
           </li>
           <li className="icon-box">
             <div className="icon">
-              <i className="fa fa-map-pin"></i>
+              <Icon name="map-pin" />
             </div>
             <div className="info">
-              <h4>Ubicación</h4>
+              <h3>Ubicación</h3>
               <p>Caracas - Venezuela</p>
             </div>
           </li>
           <li className="icon-box">
             <div className="icon">
-              <i className="fa fa-link"></i>
+              <Icon name="link" />
             </div>
             <div className="info">
-              <h4>Github</h4>
+              <h3>Github</h3>
               <p>
                 <a
                   href="https://github.com/yone27"
@@ -73,7 +74,7 @@ function About() {
       </article>
       <aside className="about__imgContainer">
         <figure className="about__img">
-          <img src="/logo.svg" alt="Yoneiker Gonzalez" />
+          <img src="/logo.svg" alt="Ilustración de Yoneiker González" width="512" height="512" />
         </figure>
       </aside>
     </section>
