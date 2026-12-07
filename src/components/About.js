@@ -1,6 +1,5 @@
 import React from 'react';
 import Icon from './Icon';
-import logo from '../assets/logo.svg';
 
 import './About.css';
 
@@ -75,7 +74,13 @@ function About() {
       </article>
       <aside className="about__imgContainer">
         <figure className="about__img">
-          <img src={logo} alt="Ilustración de Yoneiker González" width="512" height="512" />
+          <img
+            src="/avatar-v1.svg"
+            alt="Ilustración de Yoneiker González"
+            width="512"
+            height="512"
+            fetchpriority="high"
+          />
         </figure>
       </aside>
     </section>

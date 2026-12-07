@@ -12,6 +12,8 @@
     <link rel="canonical" href="https://yoneiker-gonzalez.vercel.app/" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <!-- Imagen principal (LCP): se descarga antes de que cargue React. Si cambias la imagen, súbele la versión al nombre (avatar-v2.svg). -->
+    <link rel="preload" as="image" href="%PUBLIC_URL%/avatar-v1.svg" type="image/svg+xml" fetchpriority="high" />
 
     <!-- Open Graph / redes sociales -->
     <meta property="og:type" content="website" />
