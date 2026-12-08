@@ -1,9 +1,18 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
 
 import './About.css';
 
 function About() {
+  const avatarRef = useRef(null);
+  const [avatarLoaded, setAvatarLoaded] = useState(false);
+
+  // Con el preload, normalmente la imagen ya está lista al montar.
+  useEffect(() => {
+    const img = avatarRef.current;
+    if (img && img.complete && img.naturalWidth > 0) setAvatarLoaded(true);
+  }, []);
+
   return (
     <section className="about section">
       <article className="about__info">
@@ -73,8 +82,16 @@ function About() {
         </ul>
       </article>
       <aside className="about__imgContainer">
-        <figure className="about__img">
+        <figure
+          className={avatarLoaded ? 'about__img' : 'about__img about__img--loading'}
+          aria-busy={!avatarLoaded}
+        >
+          {!avatarLoaded && <span className="about__shimmer" aria-hidden="true" />}
           <img
+            ref={avatarRef}
+            onLoad={() => setAvatarLoaded(true)}
+            onError={() => setAvatarLoaded(true)}
+            className={avatarLoaded ? undefined : 'about__avatar--loading'}
             src="/avatar-v1.svg"
             alt="Ilustración de Yoneiker González"
             width="512"
