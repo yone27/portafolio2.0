@@ -91,7 +91,6 @@ function About() {
             ref={avatarRef}
             onLoad={() => setAvatarLoaded(true)}
             onError={() => setAvatarLoaded(true)}
-            className={avatarLoaded ? undefined : 'about__avatar--loading'}
             src="/avatar-v1.svg"
             alt="Ilustración de Yoneiker González"
             width="512"
